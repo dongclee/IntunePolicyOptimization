@@ -2,9 +2,7 @@
 
 > 오래 쌓인 Intune 정책의 **중복·충돌 설정**을 설정 단위로 찾아내고, 사용자·그룹·디바이스 기준의 **실효 충돌**까지 분석해 **최적화된 정책 설계안**을 만들어 주는 PowerShell 메뉴형 도구입니다.
 
-[English](README.en.md) | **한국어**
-
-![IPO 동작 구조](ipo_architecture.png)
+<img width="1800" height="1000" alt="ipo_architecture" src="https://github.com/user-attachments/assets/2b4f2d6d-66e0-40d7-861f-bd91cd91658a" />
 
 ---
 
