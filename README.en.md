@@ -2,9 +2,7 @@
 
 > A menu-driven PowerShell tool that finds **duplicate and conflicting settings** across all your Intune policies, evaluates **effective conflicts per user, group and device**, and produces an **optimized policy blueprint**.
 
-**English** | [한국어](README.ko.md)
-
-![IPO architecture](ipo_architecture.png)
+<img width="1800" height="1000" alt="ipo_architecture" src="https://github.com/user-attachments/assets/00d9de88-0baa-4627-8f68-8ed49a660c20" />
 
 ---
 
